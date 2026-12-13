@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es"><head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Skeleton</title>  
+<link rel="icon" href="https://raw.githubusercontent.com/IMAGESARCH/InfoAlert/refs/heads/main/InfoAlert.png">        <style>  
+body{  
+  zoom: 0.8;  
+  margin:0;  
+  background:#000;  
+  display:flex;  
+  flex-direction:column;  
+  justify-content:space-between;  
+  align-items:center;  
+  height:100vh;  
+  font-family:system-ui;  
+}  
+  
+#viewer{  
+  flex:1;  
+  display:flex;  
+  align-items:center;  
+  justify-content:center;  
+}  
+  
+svg{  
+  width:240px;  
+  height:240px;  
+}  
+
+
+    
+  black {  
+      
+  }  
+  
+/* AD */
+
+    .mini-browser {
+      width: 300px;
+      height: 250px;
+      border: 1px solid #ccc;
+      overflow: hidden;
+    }
+
+    .mini-browser iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    
+
+.contenedor-script {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-script summary {
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    list-style-position: inside;
+    padding: 10px;
+    color: gray;
+}
+
+.contenedor-script summary::marker {
+    color: gray;
+}
+
+.contenedor-script summary::after {
+    content: "Ocultar publicidad";
+}
+
+.contenedor-script:not([open]) summary::after {
+    content: "Mostrar publicidad";
+}
+
+.contenido-script {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+
+/* ad */
+</style>  <style>.ts-sk-root { --ts-sk-color: #555555; background: #333; }
+.ts-sk-root, .ts-sk-root * { box-sizing: border-box; }
+.ts-sk-root *::before, .ts-sk-root *::after { visibility: hidden !important; }
+.ts-sk-text { color: #333 !important; background-color: #333 !important; background-repeat: no-repeat !important; box-decoration-break: clone; -webkit-box-decoration-break: clone; user-select: none; }
+.ts-sk-lines { display: inline; }
+.ts-sk-line { display: inline-block; max-width: 100%; vertical-align: -0.12em; background-color: #556 !important; background-repeat: no-repeat !important; user-select: none; }
+.ts-sk-surface { color: transparent !important; background-color: #000 !important; background-repeat: no-repeat !important; border-color: transparent !important; box-shadow: none !important; pointer-events: none !important; user-select: none; }
+.ts-sk-text, .ts-sk-line { border-radius: 4px; }
+.ts-sk-text, .ts-sk-line, .ts-sk-surface { animation: ts-sk-pulse 1.25s ease-in-out infinite; }
+@keyframes ts-sk-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .48; } }</style></head><body class="ts-sk-root">  <div id="viewer">  
+  <svg viewBox="0 0 100 100" class="ts-sk-surface" aria-hidden="true" tabindex="-1" style="color:transparent!important;background-color:#555555!important;border-color:transparent!important;box-shadow:none!important;background-image:none!important;aspect-ratio:192.00/192.00;"></svg>  
+</div><glass-tab-bar id="iconBar" appearance="dark" refraction="100" bezel="20" dispersion="0.40" style="width:min(700px, calc(100vw - 24px)); --glass-tab-selection: rgba(255,255,255,0.35);">
+
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+  <glass-tab><span class="lens-icon"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:16px;height:10px;"></span></span></span></glass-tab>
+
+</glass-tab-bar> <svg width="0" height="0" style="position:absolute;color:transparent!important;background-color:#333!important;border-color:transparent!important;box-shadow:none!important;background-image:none!important;aspect-ratio:192.00/192.00;" class="ts-sk-surface" aria-hidden="true" tabindex="-1"></svg>  
+  
+</body></html>
